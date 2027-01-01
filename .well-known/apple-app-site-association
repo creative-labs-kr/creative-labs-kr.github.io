@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["S4Z997VH7M.com.yongjunhong.neurons"],
+        "components": [{ "/": "/neurons/p/" }]
+      }
+    ]
+  }
+}
